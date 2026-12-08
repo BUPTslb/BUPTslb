@@ -20,12 +20,6 @@ My Research interests:
 - Agentic EDA
 - Advanced package architecture STCO
 
-### Preprints
-
-- **[HarnessArch: An Agentic Framework for Requirement-driven Architecture Design and Exploration](https://arxiv.org/abs/2612.09503)**  
-  **Libo Shen**, Rongliang Fu, Shuo Ren, Zhiyuan He, Wei Xuan, Zhenhua Zhu, Junying Huang, Xiaoming Chen, Yu Wang, and Tsung-Yi Ho.  
-  arXiv:2612.09503, 2026 · [PDF](https://arxiv.org/pdf/2612.09503)
-
 <!--
 **MORE**
 
